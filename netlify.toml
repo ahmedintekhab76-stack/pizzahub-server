@@ -1,0 +1,17 @@
+[build]
+  command = "echo No build step"
+  functions = "netlify/functions"
+  publish = "public"
+
+[functions]
+  node_bundler = "esbuild"
+
+# Send every request to the Express function
+[[redirects]]
+  from = "/*"
+  to = "/.netlify/functions/api"
+  status = 200
+  force = true
+
+[build.environment]
+  NODE_VERSION = "22"
