@@ -3,10 +3,9 @@
 REST API for PizzaHub, a pizza ordering and delivery platform. Customers order food, restaurants (vendors) manage menus and orders, and admins review the platform.
 
 ## Links
-- Live site: ADD_LINK
-- Live API: ADD_LINK
-- Client repository: ADD_LINK
-- Server repository: ADD_LINK
+- Live site: https://pizzahub-intekhab.netlify.app/
+- Live API: https://pizzahub-api-intekhab.netlify.app/
+- Client repository: https://github.com/ahmedintekhab76-stack/pizzahub-client
 
 ## Features
 - JWT verification (Better Auth keys) and role-based middleware
